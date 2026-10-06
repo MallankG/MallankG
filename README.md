@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=180&section=header&text=Mallank%20Gogri&fontSize=42&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=190&section=header&text=Mallank%20Gogri&fontSize=46&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
 
 # 👋 Hey, I'm Mallank
 
-### AI/ML Engineer • Full Stack Developer • Researcher
+### AI/ML Engineer · Full Stack Developer · NLP Researcher
 
 <p>
   <a href="https://linkedin.com/in/mallankgogri">
@@ -28,194 +28,156 @@
 
 ## 🧠 About Me
 
-<table>
-<tr>
-<td width="60%">
+I'm a Computer Science graduate student at the **University of Southern California**, with a B.Tech in Information Technology from **Dwarkadas J. Sanghvi College of Engineering**, where I graduated with **Honors in DevOps**.
 
-I'm a Computer Science graduate student at the <b>University of Southern California</b> with a background in Information Technology.
+I build at the intersection of **AI research, machine learning, and full stack engineering**, with a particular interest in making intelligent systems more reliable and useful.
 
-I build at the intersection of <b>AI research</b> and <b>real-world software</b>, with a particular interest in making AI systems more reliable, factual, and useful.
+### Areas I'm Exploring
 
-Currently exploring:
-
-🔬 Multilingual NLP  
-🤖 Agentic AI & Multi-Agent Systems  
-🧠 LLMs & RAG  
-📊 LLM Evaluation & Factuality  
-🕸️ Knowledge Graphs  
-💻 AI-powered Full Stack Applications
-
-</td>
-
-<td width="40%">
-
-### Quick Facts
-
-🎓 MS Computer Science @ USC
-
-💻 Full Stack Developer
-
-🤖 AI/ML Engineer
-
-🔬 NLP Researcher
-
-🏆 Hackathon Finalist
-
-🌎 Open Source Enthusiast
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### Build → Break → Learn → Repeat.
-
-</div>
+- 🤖 Agentic AI & Multi-Agent Systems
+- 🧠 Large Language Models & RAG
+- 🔬 Multilingual NLP
+- 🕸️ Knowledge Graphs
+- 📊 LLM Evaluation & Factuality
+- 🚀 AI-powered Full Stack Applications
+- ☁️ Cloud, DevOps & MLOps
 
 ---
 
-# 🚀 What I Build
-
-<table>
-<tr>
-
-<td width="50%">
+## 🚀 What I Build
 
 ### 📚 Zirccle
 
-AI-powered academic platform designed to make studying more organized and accessible.
+**AI-powered academic platform**
 
-**What it does**
+Zirccle is a student-focused platform built to make academic resources easier to discover, organize, and learn from.
 
-• Multimodal RAG  
-• AI note generation  
-• Personalized study plans  
-• Question paper archive  
-• AI-powered academic search
+**Features**
 
-**Built with**
+- Multimodal Retrieval-Augmented Generation
+- AI-generated notes
+- Personalized study plans
+- Question paper archive
+- Academic resource discovery
+- Semantic search
 
-`Next.js` `Supabase` `Gemini` `pgvector` `RAG`
+**Stack**
 
-</td>
-
-<td width="50%">
-
-### 📧 Puch.AI
-
-AI-powered email automation platform designed to reduce repetitive inbox work.
-
-**What it does**
-
-• Gmail OAuth  
-• Subscription classification  
-• Automated archiving & labelling  
-• AI-generated replies  
-• Daily inbox summaries  
-• Rule-based workflows
-
-**Built with**
-
-`React` `TypeScript` `Groq` `Twilio` `MongoDB`
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### ✈️ TravelEase
-
-Intelligent travel planner powered by a Gemini multi-agent architecture.
-
-**What it does**
-
-• Personalized itineraries  
-• Multi-agent planning  
-• Real-time travel data  
-• Interactive trip visualization  
-• AI itinerary editing
-
-**Built with**
-
-`Gemini` `Next.js` `Flask` `Amadeus API` `Google Maps`
-
-</td>
-
-<td width="50%">
-
-### 🫁 Lung Disease Classification
-
-Deep learning research project for automated chest X-ray classification.
-
-**Results**
-
-🎯 **96.6% Accuracy**
-
-📊 **0.97 F1 Score**
-
-🧠 **16 Pretrained CNNs**
-
-**Built with**
-
-`PyTorch` `TorchVision` `timm` `scikit-learn`
-
-</td>
-
-</tr>
-</table>
+`Next.js` `Supabase` `pgvector` `Gemini` `RAG` `ShadCN` `Tailwind CSS` `Vercel`
 
 ---
 
-# 🔬 Research
+### 📧 Puch.AI
 
-<div align="center">
+**AI-powered email automation platform**
 
-### Making AI Systems More Reliable
+A full-stack application that uses Gmail integration and AI to automate repetitive inbox workflows.
 
-</div>
+**Features**
 
-My research focuses on improving the **factuality, reliability, and evaluation of AI systems**, particularly across languages and domains.
+- Gmail OAuth integration
+- Subscription classification
+- Automated archiving and labelling
+- AI-generated replies
+- Daily inbox summaries
+- OTP authentication
+- Custom automation rules
+- Inbox analytics
 
-<div align="center">
+**Stack**
 
-**Multilingual NLP**
+`React` `TypeScript` `Node.js` `Express` `MongoDB` `Google OAuth` `Groq` `Twilio`
 
+---
+
+### ✈️ TravelEase
+
+**Intelligent AI travel planner**
+
+A travel planning application using a Gemini multi-agent architecture to generate personalized itineraries and assist with trip planning.
+
+**Features**
+
+- Multi-agent itinerary generation
+- Personalized travel plans
+- AI itinerary editing
+- Interactive trip visualization
+- Real-time travel data
+- Collaborative trip planning
+
+**Stack**
+
+`Next.js` `TypeScript` `Tailwind CSS` `Flask` `Gemini` `Amadeus API` `Google Maps API` `Clerk`
+
+---
+
+### 🌱 FASAL
+
+**Ensemble Crop Recommendation System with XAI**
+
+An agricultural AI system combining machine learning, satellite imagery, and explainability for crop recommendation and agricultural analysis.
+
+**Features**
+
+- Ensemble crop recommendation
+- Random Forest, SVC & Gradient Boosting
+- Google Earth Engine integration
+- Sentinel-2 satellite imagery
+- NDVI analysis
+- Yield forecasting
+- LIME-based explainability
+- LLaMA-powered explanations
+
+**Stack**
+
+`Python` `Scikit-learn` `Google Earth Engine` `LIME` `LLaMA 3` `Flask` `Next.js` `React`
+
+---
+
+### 🫁 Lung Disease Classification
+
+**Deep Learning-based Chest X-ray Classification**
+
+A research project exploring automated chest X-ray classification using pretrained CNN architectures and ensemble learning.
+
+**Focus**
+
+- Medical image classification
+- CNN fine-tuning
+- Ensemble learning
+- Comparative model evaluation
+
+**Stack**
+
+`PyTorch` `TorchVision` `timm` `Scikit-learn`
+
+---
+
+## 🔬 Research
+
+### Making Language Models More Reliable
+
+My research focuses on **multilingual NLP, knowledge graphs, language models, and factuality evaluation**.
+
+I am particularly interested in how structured knowledge can be combined with language models to improve factual consistency and evaluate hallucinations across languages and domains.
+
+### Research Direction
+
+**Multilingual Data**  
 ↓  
-
-**Knowledge Graphs**
-
-↓
-
-**KG-Augmented LLMs**
-
-↓
-
-**RAG & Agentic Reasoning**
-
-↓
-
-**Factuality Evaluation**
-
-↓
-
-**Hallucination Detection**
-
-</div>
+**Knowledge Graphs**  
+↓  
+**KG-Augmented LLMs**  
+↓  
+**Retrieval & Reasoning**  
+↓  
+**Fine-Grained Evaluation**  
+↓  
+**Factuality & Hallucination Analysis**
 
 ### Research Interests
 
-<p>
-<img src="https://img.shields.io/badge/Multilingual_NLP-4facfe?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Knowledge_Graphs-7c3aed?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM_Evaluation-f97316?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-10b981?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic_AI-ec4899?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-06b6d4?style=for-the-badge"/>
-</p>
+`Multilingual NLP` · `Knowledge Graphs` · `LLM Evaluation` · `RAG` · `Agentic AI` · `Factuality` · `Hallucination Detection`
 
 ### 🔬 Research Lead · Init.ai
 
@@ -223,107 +185,123 @@ Spearheading NLP-focused research as Research Lead at Init.ai, the AI/ML committ
 
 ---
 
-# 💼 Experience
+## 📑 Publications & Research Projects
 
-<table>
-<tr>
-<td>
+### 🫁 Lung Disease Classification
+
+Research on deep learning-based automated chest X-ray classification using pretrained CNN architectures and ensemble learning.
+
+**Status:** Under review at Springer Nature Computer Science
+
+`PyTorch` `Deep Learning` `Medical Imaging` `CNNs`
+
+---
+
+### 🌱 FASAL
+
+**Ensemble Crop Recommendation System using Google Earth Engine and XAI Interpretability**
+
+Research combining machine learning, remote sensing, satellite imagery, and explainable AI for agricultural applications.
+
+**Status:** Accepted and presented at ICERECT 2025, to be published in IEEE Xplore
+
+`Machine Learning` `Remote Sensing` `XAI` `Google Earth Engine`
+
+---
+
+### 🕸️ Multilingual Knowledge Graphs for LLM Factuality
+
+Ongoing NLP research exploring knowledge graph-augmented language models and multilingual evaluation methodologies for factuality and hallucination analysis.
+
+**Focus**
+
+`Multilingual NLP` `Knowledge Graphs` `LLMs` `Factuality` `LLM Evaluation`
+
+---
+
+## 💼 Experience
 
 ### AI Engineer Intern
-**Quickyearning Pvt. Ltd.**
+**Quickyearning Pvt. Ltd. · Mumbai**
 
-`Python` `Pandas` `FastAPI` `LangChain` `Hugging Face` `LSTM` `FinBERT`
+`Jul 2025 – Sep 2025`
 
-</td>
-</tr>
+**AI Engineering · Machine Learning · Full Stack**
 
-<tr>
-<td>
+- Built scalable data pipelines using **Python, Pandas, and FastAPI** for AI-driven analytics
+- Developed a **multi-agent stock prediction system** using LangChain, Hugging Face, LSTM, and FinBERT
+- Migrated modular React architecture to **Next.js with SSR**
+- Reworked application state management from **Redux to Zustand**
+- Integrated live financial charting with **WebSocket APIs**
+- Worked across ML pipelines, backend systems, and production-facing frontend architecture
 
-• Built scalable data pipelines reducing AI analytics latency to **150ms**
-
-• Developed a **multi-agent stock prediction system**
-
-• Migrated React architecture to **Next.js SSR**
-
-• Reworked state management from **Redux to Zustand**
-
-• Integrated live WebSocket-based financial charting
-
-</td>
-</tr>
-
-<tr>
-<td>
+---
 
 ### Software Engineer Intern
-**Theta Sound**
+**Theta Sound · Chennai**
 
-`Python` `TensorFlow Lite` `Firebase` `Web Audio API`
+`Feb 2025 – Jul 2025`
 
-</td>
-</tr>
+**Machine Learning · Real-time Systems · Audio**
 
-<tr>
-<td>
-
-• Built real-time stress detection using **earbud biometrics**
-
-• Developed spatiotemporal learning for **context-aware task automation**
-
-• Designed low-latency therapeutic audio systems
-
-</td>
-</tr>
-
-</table>
+- Built real-time stress detection using **earbud biometric signals**
+- Developed TensorFlow Lite ML models for adaptive therapeutic experiences
+- Architected a **spatiotemporal learning algorithm** for context-aware task automation
+- Designed cloud-integrated systems using **Firebase Cloud Functions**
+- Worked with Web Audio APIs for low-latency audio processing
 
 ---
 
-# ⚡ Tech Stack
+## 🎓 Education
 
-<div align="center">
+### University of Southern California
 
-### Languages
+**Master of Science in Computer Science**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts" />
+`2026 – Present`
 
-<br/>
-
-### Frontend & Backend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,tailwind" />
-
-<br/>
-
-### AI / ML
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-FF6B6B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-4CAF50?style=for-the-badge"/>
-
-<br/>
-
-### Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,aws,docker" />
-
-<br/>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-
-</div>
+`Artificial Intelligence` · `Machine Learning` · `Software Engineering` · `Natural Language Processing`
 
 ---
 
-# 🏆 Achievements
+### Dwarkadas J. Sanghvi College of Engineering
+
+**B.Tech in Information Technology with Honors in DevOps**
+
+`2022 – 2026` · Mumbai, India
+
+<p>
+<img src="https://img.shields.io/badge/CGPA-9.05%2F10-4facfe?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/85.39%25-Overall-7c3aed?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Honors-DevOps-f97316?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/166-Credits-10b981?style=for-the-badge"/>
+</p>
+
+### Relevant Coursework
+
+**Core Computer Science**
+
+`Data Structures` · `Advanced Data Structures` · `Design & Analysis of Algorithms` · `Operating Systems` · `Database Management Systems` · `Computer Networks` · `Software Engineering` · `Service Oriented Architecture` · `Parallel & Distributed Computing` · `Design Patterns`
+
+**AI, ML & Data**
+
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Predictive Analytics` · `Statistical Analysis` · `Data Warehousing & Mining` · `Big Data Analytics` · `Image Processing & Computer Vision` · `Semantic Web Technology`
+
+**Systems, Cloud & DevOps**
+
+`DevOps` · `MLOps` · `Cloud Engineering` · `Cryptography & Network Security` · `Full Stack Web Development`
+
+**Foundations**
+
+`Formal Languages & Automata Theory` · `Logic Design & Computer Architecture` · `Computer Networks` · `Applied Mathematics`
+
+### DevOps Honors Track
+
+`Development Frameworks` · `DevOps` · `MLOps` · `Cloud Engineering`
+
+---
+
+## 🏆 Achievements
 
 <div align="center">
 
@@ -333,84 +311,106 @@ Spearheading NLP-focused research as Research Lead at Init.ai, the AI/ML committ
 | 🥈 Techathon Hackathon | Runner-Up / 50+ teams |
 | 🏆 TechFiesta Hackathon | 6th / 400+ teams |
 | 🥉 Plannered Business Hackathon | 3rd Place |
-| 🔬 Cohere Labs Open Science Community | Selected Member |
+| 🧠 ML × Generative AI '25 | Oxford ML School × AI for Global Goals |
+| 🔬 Open Science Community | Cohere Labs |
 
 </div>
 
 ---
 
-# 🎓 Education
+## 🌎 Leadership & Community
+
+### 🔬 Research Lead · Init.ai
+
+Spearheading NLP-focused research within the AI/ML committee of DJSCE, with work spanning language models, knowledge graphs, and applied AI research.
+
+### 📢 Marketing Head · Google Developer Groups DJSCE
+
+- Secured **₹1 lakh+ in sponsorships**
+- Organized a hackathon and Cloud Study Jam
+- Managed outreach, partnerships, and promotional campaigns
+- Contributed to technical community building at DJSCE
+
+### 🎤 Vice President · DJSCE MUN Society
+
+- Helped organize conferences with **150+ delegates**
+- Chaired MUN conferences across Mumbai
+- Worked across event planning, operations, and delegate engagement
+
+### 🤝 Community
+
+- Mentored juniors and peers in AI, software development, and research
+- Helped beginners get started with technical projects and AI workflows
+- Built student-focused technology through Zirccle
+- Participated in college community initiatives and blood donation drives
+
+---
+
+## ⚡ Tech Stack
 
 <div align="center">
 
-### University of Southern California
+### Languages
 
-**Master of Science in Computer Science**
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts" />
 
-<br>
+<br/><br/>
 
-### Dwarkadas J. Sanghvi College of Engineering
+### Frontend
 
-**B.Tech in Information Technology**
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
 
-**CGPA: 9.07 / 10**
+<br/><br/>
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask" />
+
+<br/><br/>
+
+### AI / ML
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-FF6B6B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-4CAF50?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Knowledge_Graphs-7c3aed?style=for-the-badge"/>
+
+<br/><br/>
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,aws,docker" />
+
+<br/><br/>
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
 </div>
 
 ---
 
-# 🌱 Beyond Code
+## 🧭 What I'm Exploring
 
-<table>
-<tr>
-<td align="center" width="80">🤖</td>
-<td>
+<div align="center">
 
-<b>Robotics</b>
+| 🤖 Agentic AI | 🧠 NLP & LLMs | 🕸️ Knowledge | ☁️ Systems |
+|:---:|:---:|:---:|:---:|
+| Multi-agent systems | Multilingual NLP | Knowledge Graphs | Cloud |
+| Tool use | RAG | Structured reasoning | DevOps |
+| Reasoning workflows | Factuality | Grounded generation | MLOps |
 
-Started programming with Scratch and explored robotics during school.
-
-</td>
-</tr>
-
-<tr>
-<td align="center">🎮</td>
-<td>
-
-<b>Game Development</b>
-
-Built games using Scratch and participated in game programming competitions.
-
-</td>
-</tr>
-
-<tr>
-<td align="center">🎤</td>
-<td>
-
-<b>Community & Leadership</b>
-
-Former Vice President of DJSCE MUN Society and Marketing Head at GDG DJSCE.
-
-</td>
-</tr>
-
-<tr>
-<td align="center">🏏</td>
-<td>
-
-<b>Outside Tech</b>
-
-Cricket, football, gaming, anime and technology documentaries.
-
-</td>
-</tr>
-
-</table>
+</div>
 
 ---
 
-# 📊 GitHub Activity
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -426,22 +426,22 @@ Cricket, football, gaming, anime and technology documentaries.
 
 ---
 
-# 🤝 Let's Build Something
+## 🌱 Beyond Code
+
+- 🎮 **Game Development:** Started programming with Scratch and participated in game programming competitions
+- 🤖 **Robotics:** Explored robotics and hardware during school alongside early programming projects
+- 🏏 **Sports & Gaming:** Cricket, football, gaming, anime, and technology documentaries
+- 🎤 **Public Speaking:** MUNs, technical communities, hackathons, and student events
+
+---
+
+## 🤝 Let's Connect
 
 <div align="center">
 
-### I'm always interested in
+### Interested in building something around
 
-`🔬 AI Research`  
-`🤖 Agentic AI`  
-`🧠 LLMs & NLP`  
-`💻 Full Stack Products`  
-`🌎 Open Source`  
-`🚀 Interesting Problems`
-
-<br/>
-
-If you're working on something interesting, let's connect.
+`AI Research` · `Agentic AI` · `LLMs` · `NLP` · `Full Stack` · `Open Source`
 
 <br/>
 
@@ -453,8 +453,12 @@ If you're working on something interesting, let's connect.
 <img src="https://img.shields.io/badge/Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<a href="https://github.com/mallankg">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=110&section=footer" width="100%"/>
 
 </div>
