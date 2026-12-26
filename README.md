@@ -56,7 +56,6 @@ Exploring: `Agentic AI` · `LLMs & RAG` · `Low-Latency C++` · `Multilingual NL
 | 🧳 **Wayfare** *(private)* | Group trip planner you chat with on the web, Telegram, Discord or iMessage. Specialist agents build day-by-day plans that fit everyone's budget | `Next.js` `FastAPI` `LangGraph` `Groq` |
 | 👗 **Zirccle** *(private)* | AI wardrobe and social fashion app with a RAG style assistant. 91 API operations, 237 tests | `FastAPI` `React Native` `PostgreSQL` `FAISS` |
 | 📧 **[Puch.AI Inbox Manager](https://github.com/MallankG/puch-inbox-frontend)** | Gmail subscription manager. LLMs sort senders, you archive or unsubscribe | `React` `Node.js` `MongoDB` `Groq` |
-| ✈️ **[TravelEase](https://github.com/MallankG/Trip_Planner)** | AI travel planner that builds day-by-day trips | `Next.js` `Flask` `Groq` |
 | 🗂️ **[Unified ETL Platform](https://github.com/MallankG/pipeline)** | Ingest, clean, version and export AI-ready datasets from many sources | `Next.js` `FastAPI` `Supabase` |
 | 🧠 **Second Brain** *(private)* | Obsidian knowledge base any AI agent can read and update. Updates itself every morning | `Obsidian` `Markdown` `Git` |
 
