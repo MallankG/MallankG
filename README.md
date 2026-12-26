@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=190&section=header&text=Mallank%20Gogri&fontSize=46&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
 
-### AI/ML Engineer · Full Stack Developer · NLP Researcher
+### Software Engineer · AI/ML · Low-Latency C++ · NLP Researcher
 
 M.S. Computer Science at **USC** (2026 to 2028) · B.Tech IT, Honors in DevOps, **DJSCE Mumbai**
 
@@ -23,7 +23,9 @@ M.S. Computer Science at **USC** (2026 to 2028) · B.Tech IT, Honors in DevOps, 
 
 I build AI systems that work in production: multi-agent apps, RAG, and the backends behind them. I also do research on making LLMs more factual across languages.
 
-Exploring: `Agentic AI` · `LLMs & RAG` · `Multilingual NLP` · `Knowledge Graphs` · `LLM Evaluation`
+Right now I'm also learning low-latency systems in C++: lock-free queues, order books and market data, measured in nanoseconds.
+
+Exploring: `Agentic AI` · `LLMs & RAG` · `Low-Latency C++` · `Multilingual NLP` · `LLM Evaluation`
 
 ---
 
@@ -31,11 +33,17 @@ Exploring: `Agentic AI` · `LLMs & RAG` · `Multilingual NLP` · `Knowledge Grap
 
 | Project | What it is | Stack |
 |:---|:---|:---|
-| 🏛️ **Trojan Connect** | Multi-agent platform for USC campus life. Top 10 in AI out of 90+ teams. Request to confirmed booking in 4.5 s, 164 backend tests | `Next.js` `FastAPI` `Supabase` `Gemini` |
-| 🔎 **TraceLayer** | AI financial-crime investigation platform. I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026 | `Graphs` `LLMs` |
+| 🏛️ **[Trojan Connect](https://github.com/MallankG/TrojanConnect)** | Multi-agent platform for USC campus life. Top 10 in AI out of 90+ teams. Request to confirmed booking in 4.5 s, 164 backend tests | `Next.js` `FastAPI` `Supabase` `Gemini` |
+| 🔎 **[TraceLayer](https://github.com/MallankG/TrojanHacks2026)** | AI financial-crime investigation platform. I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026 | `Graphs` `LLMs` |
+| ⚡ **[LatencyEngine](https://github.com/MallankG/LatencyEngine)** | A small stock exchange and market-making trader. Lock-free queues, ITCH 5.0 market data, 42 ns per matching command (measured on a 4-vCPU cloud VM) | `C++20` `CMake` `GoogleTest` `WebAssembly` |
+| 🧩 **[Memory Aware](https://github.com/MallankG/memory-aware)** | Local LLM server that shares one model between apps, reserves memory before a request starts, and says why a request waits | `Python` `MLX` `llama.cpp` |
 | 👗 **Zirccle** | AI wardrobe and social fashion app with a RAG style assistant. 91 API operations, 237 tests | `FastAPI` `React Native` `PostgreSQL` `FAISS` |
-| 📧 **Puch.AI Inbox Manager** | Gmail subscription manager. LLMs sort senders, you archive or unsubscribe | `React` `Node.js` `MongoDB` `Groq` |
-| ✈️ **TravelEase** | AI travel planner built on a Gemini multi-agent model | `Next.js` `Flask` `Gemini` |
+| 📧 **[Puch.AI Inbox Manager](https://github.com/MallankG/puch-inbox-frontend)** | Gmail subscription manager. LLMs sort senders, you archive or unsubscribe | `React` `Node.js` `MongoDB` `Groq` |
+| ✈️ **[TravelEase](https://github.com/MallankG/Trip_Planner)** | AI travel planner that builds day-by-day trips | `Next.js` `Flask` `Groq` |
+| 🌎 **[Earthquake Sentiment Study](https://github.com/MallankG/earthquake-sentiment-analysis)** | Collects and charts public reaction to the Nov 2026 Manhattan Beach earthquake. 73,582 records from 9 sources | `Python` `Transformers` `React` |
+| 🗣️ **[Learning How to Ask](https://github.com/MallankG/learning-how-to-ask)** | Reimplementation of the BluePen paper: training a chat model to ask new users better questions | `PyTorch` `Transformers` |
+| 🛠️ **[Skill Difference](https://github.com/MallankG/skill-difference)** | One local page to install, remove and track skills across 59 AI coding tools | `Rust` `SQLite` `React` |
+| 📚 **[LLM Techniques](https://github.com/MallankG/LLMtechniques)** | A tiny transformer on a laptop CPU to learn LoRA, QLoRA, PPO, DPO, GRPO, KV cache, RoPE and MoE from scratch | `PyTorch` |
 | 🧠 **Second Brain** | Obsidian knowledge base any AI agent can read and update. Updates itself every morning | `Obsidian` `Markdown` `Git` |
 
 ---
@@ -43,7 +51,7 @@ Exploring: `Agentic AI` · `LLMs & RAG` · `Multilingual NLP` · `Knowledge Grap
 ## 🔬 Research
 
 - **Knowledge Graph Augmented Multilingual Benchmark for Factual LLM Evaluation** (first author). Accepted at MAI-2026, Springer LNEE
-- **FASAL: Crop Recommendation with Google Earth Engine and XAI.** Published at ICERECT 2025 (IEEE). 98% accuracy
+- **FASAL: Crop Recommendation with Google Earth Engine and XAI.** ICERECT 2025 (IEEE)
 - **Human Action Recognition** with adaptive graph convolutions and temporal transformers (first author)
 - **Lung Disease Classification** with 16 pretrained CNNs on chest X-rays (co-author)
 
@@ -77,7 +85,7 @@ Exploring: `Agentic AI` · `LLMs & RAG` · `Multilingual NLP` · `Knowledge Grap
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,c,react,nextjs,tailwind,nodejs,fastapi,flask,pytorch,tensorflow,postgres,mongodb,redis,supabase,aws,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,c,rust,cmake,react,nextjs,tailwind,nodejs,fastapi,flask,pytorch,tensorflow,postgres,mongodb,redis,supabase,aws,docker,git,github" />
 
 <br/><br/>
 
