@@ -41,7 +41,7 @@ Right now that means a small stock exchange in C++ and a quant research platform
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/Juno"><img src="assets/projects/juno.png" width="100%" alt="Juno sign-in page: Hi, I'm Juno. I read your calendar and mail, tell you what matters, and remember what you tell me." /></a>
 <br /><b><a href="https://github.com/MallankG/Juno">Juno</a></b>
-<br />A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own.<br /><a href="https://juno-mallank.vercel.app">Live site</a>
+<br />A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own.<br /><a href="https://juno-mallank.vercel.app">Live site</a> · <a href="https://x.com/MallankG/status/2136858841988165950">Demo post</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/AgentWidget"><img src="assets/projects/agentwidget.png" width="100%" alt="AgentWidget: Claude Code asks to run a command, with Allow once and Deny buttons, above two desktop pets." /></a>
@@ -55,7 +55,7 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 - **[Memory Aware](https://github.com/MallankG/memory-aware)**: a local LLM server that shares one model between apps and says why a request waits
 - **[Skill Difference](https://github.com/MallankG/skill-difference)**: one local page to manage skills across 59 AI coding tools
-- **[Upscore](https://github.com/MallankG/upscore)**: an agent that coaches your credit score up, where every number comes from code, not the model
+- **[Upscore](https://github.com/MallankG/upscore)**: an agent that coaches your credit score up, where every number comes from code, not the model · [Demo video](https://youtu.be/FwU9uwcf6p4)
 - **[Wayfare](https://github.com/MallankG/wayfare)**: a group trip planner you chat with on the web, Telegram, Discord or iMessage
 - **[Learning How to Ask](https://github.com/MallankG/learning-how-to-ask)**: a reimplementation of the BluePen paper, training a chat model to ask better questions
 - **[LLM Techniques](https://github.com/MallankG/LLMtechniques)**: LoRA, DPO, GRPO, KV cache, RoPE and MoE from scratch on a tiny transformer
@@ -143,19 +143,3 @@ Right now that means a small stock exchange in C++ and a quant research platform
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&background=0E1115&border=0E1115&stroke=2A2F36&ring=F0F2F5&fire=F0F2F5&currStreakNum=F0F2F5&sideNums=F0F2F5&currStreakLabel=F0F2F5&sideLabels=969EA8&dates=6B7280&border_radius=16&card_width=820" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&bg_color=0E1115&color=969EA8&line=F0F2F5&point=F0F2F5&area=true&area_color=F0F2F5&hide_border=true&radius=16&title_color=F0F2F5" width="100%" alt="A graph of my GitHub contributions per day over the last month." />
-
-### Just for fun
-
-<a href="https://github.com/MallankG/AgentWidget"><img src="assets/pets.png" width="100%" alt="Eight AgentWidget pets: Fig the axolotl for Claude Code, Tuck the snail for Codex, Juno the bunny for Gemini CLI, Dew the frog for Copilot CLI, Button the mushroom for Cursor, Pip the hedgehog for ChatGPT, Dusk the bat for Claude and Perry the pear for Gemini." /></a>
-
-Every AI coding agent on my computer gets a pet in [AgentWidget](https://github.com/MallankG/AgentWidget). A yellow "!" means that agent is waiting on me, a green flag means it's done, and a dizzy pet means something broke.
-
-<!--ACTIVITY:START-->
-**Lately on GitHub, this week** (refreshed every morning)
-
-- Most commits went into [skill-difference](https://github.com/MallankG/skill-difference): 20 commits on 1 day. Latest: “Rebuild the page with shadcn/ui, for version 0.2.0”
-- Also pushed to [pipeline](https://github.com/MallankG/pipeline) (4) and [health-backend](https://github.com/MallankG/health-backend) (4).
-- Opened a pull request in [uxlfoundation/oneTBB](https://github.com/uxlfoundation/oneTBB): “Release resources when creating an arena fails”
-- Opened a pull request in [cameron314/concurrentqueue](https://github.com/cameron314/concurrentqueue): “Fix rollback of failed enqueues with a producer token”
-- Busiest day: Saturday, with 69 commits.
-<!--ACTIVITY:END-->
