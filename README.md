@@ -1,140 +1,80 @@
-<div align="center">
+<img src="assets/banner.png" width="100%" alt="Mallank Gogri. M.S. Computer Science at USC, class of 2028. Beside the name, tilted screens from my projects: QuantBench, LatencyEngine, Relay, AgentWidget, Skill Difference and Juno." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=190&section=header&text=Mallank%20Gogri&fontSize=46&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
+### Hey, I'm Mallank. I build fast systems, and AI that knows when to ask a person.
 
-### Software Engineer · AI/ML · Low-Latency C++ · NLP Researcher
+Right now that means a small stock exchange in C++ and a quant research platform on top of it, where each part is checked against a published paper or a well-known tool. On the AI side, I build agents where plain code, not the model, decides what's allowed, and I do research on making LLMs more factual across languages.
 
-M.S. Computer Science at **USC** (2026 to 2028) · B.Tech IT, Honors in DevOps, **DJSCE Mumbai**
+<a href="https://linkedin.com/in/mallankgogri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png" /><img src="assets/linkedin-light.png" height="50" alt="LinkedIn" /></picture></a>&nbsp;
+<a href="https://mallankg.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png" /><img src="assets/portfolio-light.png" height="50" alt="Portfolio" /></picture></a>&nbsp;
+<a href="mailto:mallankgogri1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.png" /><img src="assets/email-light.png" height="50" alt="Email me" /></picture></a>
 
-<p>
-  <a href="https://linkedin.com/in/mallankgogri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mallankgogri1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://mallankg.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-4facfe?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://devpost.com/MallankG"><img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white"/></a>
-</p>
+<br />
 
-<img src="https://komarev.com/ghpvc/?username=mallankg&style=for-the-badge&color=4facfe" alt="Profile Views"/>
+### Building now
 
-</div>
+**[QuantBench](https://github.com/MallankG/quantbench)** · A quant research platform in C++20. It stores every event of a trading day, answers questions about it, backtests strategies and prices options. [Try it](https://quantbench-one.vercel.app)
 
----
+**[LatencyEngine](https://github.com/MallankG/LatencyEngine)** · A small stock exchange and a market-making trader, with lock-free queues and Nasdaq's ITCH 5.0 market data. 42 ns per matching command.
 
-## 🧠 About
+**[Relay](https://github.com/MallankG/healthcare-agent-fleet)** · AI agents that book visits, check in after surgery, review bills and order supplies for a hospital. Code checks who is asking, and a person makes every clinical or money call. 52/55 on its eval suite. [Try the demo](https://relay-care-demo.vercel.app)
 
-I build AI systems that work in production: multi-agent apps, RAG, and the backends behind them. I also do research on making LLMs more factual across languages.
+**[ScrollXiv](https://github.com/MallankG/ScrollXiv)** · Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source. [Try it](https://scrollxiv.vercel.app)
 
-Right now I'm also learning low-latency systems in C++: lock-free queues, order books and market data, measured in nanoseconds.
+**[Juno](https://github.com/MallankG/Juno)** · A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own. [Try it](https://juno-mallank.vercel.app)
 
-Exploring: `Agentic AI` · `LLMs & RAG` · `Low-Latency C++` · `Multilingual NLP` · `LLM Evaluation`
+**[AgentWidget](https://github.com/MallankG/AgentWidget)** · A desktop pet for each AI coding agent on your computer. It shows what the agent is doing, and you answer it from the pet.
 
----
+### Also built
 
-## 🚀 Projects
+- **[Memory Aware](https://github.com/MallankG/memory-aware)**: a local LLM server that shares one model between apps and says why a request waits
+- **[Skill Difference](https://github.com/MallankG/skill-difference)**: one local page to manage skills across 59 AI coding tools
+- **[Upscore](https://github.com/MallankG/upscore)**: an agent that coaches your credit score up, where every number comes from code, not the model
+- **[Wayfare](https://github.com/MallankG/wayfare)**: a group trip planner you chat with on the web, Telegram, Discord or iMessage
+- **[Learning How to Ask](https://github.com/MallankG/learning-how-to-ask)**: a reimplementation of the BluePen paper, training a chat model to ask better questions
+- **[LLM Techniques](https://github.com/MallankG/LLMtechniques)**: LoRA, DPO, GRPO, KV cache, RoPE and MoE from scratch on a tiny transformer
+- **[Earthquake Sentiment Study](https://github.com/MallankG/earthquake-sentiment-analysis)**: 73,582 records on the Nov 2026 Manhattan Beach earthquake, collected from 9 sources and charted
 
-### Latest
+### Hackathons
 
-| Project | What it is | Stack |
-|:---|:---|:---|
-| 📊 **[QuantBench](https://github.com/MallankG/quantbench)** | Quant research platform: stores every event of a trading day, answers questions about it, backtests strategies and prices options, and checks each part against a paper or a well-known tool. Builds on LatencyEngine. [Live site](https://quantbench-one.vercel.app) | `C++20` `Python` `PyTorch` `React` |
-| ⚡ **[LatencyEngine](https://github.com/MallankG/LatencyEngine)** | A small stock exchange and market-making trader. Lock-free queues, ITCH 5.0 market data, 42 ns per matching command (measured on a 4-vCPU cloud VM) | `C++20` `CMake` `GoogleTest` `WebAssembly` |
-| 🛠️ **[Skill Difference](https://github.com/MallankG/skill-difference)** | One local page to install, remove and track skills across 59 AI coding tools | `Rust` `SQLite` `React` |
-| 🧩 **[Memory Aware](https://github.com/MallankG/memory-aware)** | Local LLM server that shares one model between apps, reserves memory before a request starts, and says why a request waits | `Python` `MLX` `llama.cpp` |
-| 🎬 **[ScrollXiv](https://github.com/MallankG/ScrollXiv)** | Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source. [Live demo](https://scrollxiv.vercel.app) | `React` `Cloudflare Workers` `Python` `Manim` |
-| 🐾 **[AgentWidget](https://github.com/MallankG/AgentWidget)** | A desktop pet for each AI agent on your computer. Shows what it is doing, and you answer its prompts from the pet. Tested on Linux | `Tauri` `Rust` `TypeScript` |
-| 🌙 **[Juno](https://github.com/MallankG/Juno)** | Personal assistant on your phone: morning brief, mail sorted into Gmail drafts, calendar events you approve, long-term memory and voice. [Live app](https://juno-mallank.vercel.app) | `eve` `Groq` `Supermemory` `Deepgram` `Vercel` |
-| 🏥 **[Relay](https://github.com/MallankG/healthcare-agent-fleet)** | Hospital agent fleet for booking, recovery follow-up, billing checks and supplies. Code checks who is asking, and a human approves anything clinical or financial. 52/55 on its agent evaluation suite. [Live demo](https://relay-care-demo.vercel.app) | `FastAPI` `Google ADK` `Gemini` `FHIR` `Next.js` |
-| 📈 **[Upscore](https://github.com/MallankG/upscore)** | Agent that coaches your credit score up over email and Slack. Every number comes from code, not the model. Built for Fly.io Hacksgiving 2026 | `Python` `SQLite` |
-| 🗣️ **[Learning How to Ask](https://github.com/MallankG/learning-how-to-ask)** | Reimplementation of the BluePen paper: training a chat model to ask new users better questions | `PyTorch` `Transformers` |
-| 📚 **[LLM Techniques](https://github.com/MallankG/LLMtechniques)** | A tiny transformer on a laptop CPU to learn LoRA, QLoRA, PPO, DPO, GRPO, KV cache, RoPE and MoE from scratch | `PyTorch` |
-| 🌎 **[Earthquake Sentiment Study](https://github.com/MallankG/earthquake-sentiment-analysis)** | Collects and charts public reaction to the Nov 2026 Manhattan Beach earthquake. 73,582 records from 9 sources | `Python` `Transformers` `React` |
-
-### Hackathons and earlier work
-
-| Project | What it is | Stack |
-|:---|:---|:---|
-| 🏛️ **[Trojan Connect](https://github.com/MallankG/TrojanConnect)** | Multi-agent platform for USC campus life. Top 10 in AI out of 90+ teams. Request to confirmed booking in 4.5 s, 164 backend tests | `Next.js` `FastAPI` `Supabase` `Gemini` |
-| 🔎 **[TraceLayer](https://github.com/MallankG/TrojanHacks2026)** | AI financial-crime investigation platform. I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026 | `Graphs` `LLMs` |
-| 🧳 **[Wayfare](https://github.com/MallankG/wayfare)** | Group trip planner you chat with on the web, Telegram, Discord or iMessage. Specialist agents build day-by-day plans that fit everyone's budget | `Next.js` `FastAPI` `LangGraph` `Groq` |
-| 👗 **Zirccle** *(private)* | AI wardrobe and social fashion app with a RAG style assistant. 91 API operations, 237 tests | `FastAPI` `React Native` `PostgreSQL` `FAISS` |
-| 📧 **[Puch.AI Inbox Manager](https://github.com/MallankG/puch-inbox-frontend)** | Gmail subscription manager. LLMs sort senders, you archive or unsubscribe | `React` `Node.js` `MongoDB` `Groq` |
-| 🗂️ **[Unified ETL Platform](https://github.com/MallankG/pipeline)** | Ingest, clean, version and export AI-ready datasets from many sources | `Next.js` `FastAPI` `Supabase` |
-| 🧠 **Second Brain** *(private)* | Obsidian knowledge base any AI agent can read and update. Updates itself every morning | `Obsidian` `Markdown` `Git` |
+- **[Trojan Connect](https://github.com/MallankG/TrojanConnect)**: an agent network for USC campus life. Top 10 in AI out of 90+ teams
+- **[TraceLayer](https://github.com/MallankG/TrojanHacks2026)**: a financial-crime investigation platform, where I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026
 
 ### Open source
 
-| Pull request | What it fixes | Status |
-|:---|:---|:---|
-| [moodycamel ConcurrentQueue #470](https://github.com/cameron314/concurrentqueue/pull/470) | Rollback of failed enqueues with a producer token | Open |
-| [oneTBB #2352](https://github.com/uxlfoundation/oneTBB/pull/2352) | Release resources when creating an arena fails | Open |
+- **[ConcurrentQueue #470](https://github.com/cameron314/concurrentqueue/pull/470)**: fixes the rollback of failed enqueues with a producer token (open)
+- **[oneTBB #2352](https://github.com/uxlfoundation/oneTBB/pull/2352)**: releases resources when creating an arena fails (open)
 
-More on GitHub: [Personal Finance Visualizer](https://github.com/MallankG/Personal-finance-visualizer) · [Crop Yield Prediction](https://github.com/MallankG/crop-recommendation-system) · [Music Recommender](https://github.com/MallankG/Music-Recommender) · [Travel Itinerary](https://github.com/MallankG/Travel-itinerary) · [Portfolio site](https://github.com/MallankG/portfolio)
-
----
-
-## 🔬 Research
+### Research
 
 - **Knowledge Graph Augmented Multilingual Benchmark for Factual LLM Evaluation** (first author). Accepted at MAI-2026, Springer LNEE
 - **FASAL: Crop Recommendation with Google Earth Engine and XAI.** ICERECT 2025 (IEEE)
 - **Human Action Recognition** with adaptive graph convolutions and temporal transformers (first author)
 - **[Lung Disease Classification](https://github.com/MallankG/Lung-Disease-Classification)** with 16 pretrained CNNs on chest X-rays (co-author)
 
----
+<details>
+<summary><b>Experience, earlier projects and more</b></summary>
 
-## 💼 Experience
+<br />
+
+**Experience**
 
 - **Student Worker, USC ITS Learning Environments** · 2026 to present
 - **Software Engineer Intern, Quickyearning** · Mumbai · 2025. FastAPI market-data pipelines (150 ms P80 latency), a multi-agent stock prediction system, and a React to Next.js migration
 - **Software Engineer Intern, Theta Sound** · Chennai · 2025. Real-time stress detection from earbud signals with TensorFlow Lite
+- **B.Tech IT, Honors in DevOps**, DJSCE Mumbai
 
----
+**Earlier projects**
 
-## 🏆 Highlights
+- **Zirccle** *(private)*: an AI wardrobe and social fashion app with a RAG style assistant. 91 API operations, 237 tests
+- **[Puch.AI Inbox Manager](https://github.com/MallankG/puch-inbox-frontend)**: a Gmail subscription manager where LLMs sort senders
+- **[Unified ETL Platform](https://github.com/MallankG/pipeline)**: ingest, clean, version and export AI-ready datasets
+- **Second Brain** *(private)*: an Obsidian knowledge base any AI agent can read and update
+- More: [Personal Finance Visualizer](https://github.com/MallankG/Personal-finance-visualizer) · [Crop Yield Prediction](https://github.com/MallankG/crop-recommendation-system) · [Music Recommender](https://github.com/MallankG/Music-Recommender) · [Travel Itinerary](https://github.com/MallankG/Travel-itinerary) · [Portfolio site](https://github.com/MallankG/portfolio)
 
-<div align="center">
+**Also**
 
-| Achievement | Result |
-|:---|:---:|
-| 🏆 USC Hackathon (Trojan Connect) | Top 10 in AI / 90+ teams |
-| 🥉 TrojanHacks 2026 (TraceLayer) | Top 3, Financial track |
-| 🥈 Techathon Hackathon | Runner-Up / 50+ teams |
-| 🏆 TechFiesta Hackathon | 6th / 400+ teams |
-| 🔬 Research Lead, DJ InIT.ai · Marketing Head, GDG DJSCE · VP, DJSCE MUN | Leadership |
+- Runner-up at Techathon (50+ teams) and 6th at TechFiesta (400+ teams). More builds on [Devpost](https://devpost.com/MallankG)
+- Research Lead at DJ InIT.ai, Marketing Head at GDG DJSCE, VP of DJSCE MUN
+- I work in Python, C++, TypeScript, FastAPI, Next.js, PyTorch, Postgres, Redis, Docker and AWS
 
-</div>
-
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,cpp,c,rust,cmake,react,nextjs,tailwind,nodejs,fastapi,flask,pytorch,tensorflow,postgres,mongodb,redis,supabase,aws,docker,git,github" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-412991?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi--Agent-FF6B6B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-4CAF50?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Knowledge_Graphs-7c3aed?style=for-the-badge"/>
-
-</div>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mallankg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mallankg&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=110&section=footer" width="100%"/>
-
-</div>
+</details>
