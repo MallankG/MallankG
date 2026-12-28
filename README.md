@@ -107,21 +107,28 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 ### Tech stack
 
-**Languages**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=cpp,c,python,ts,js,java,rust" height="44" alt="C++, C, Python, TypeScript, JavaScript, Java and Rust" />
-
-**Back end and data**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" height="44" alt="FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Redis and Supabase" />
-
-**AI and ML**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow" height="44" alt="PyTorch and TensorFlow" /><br />
-LangChain · RAG · multi-agent systems · NLP · knowledge graphs
-
-**Front end**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" height="44" alt="React, Next.js and Tailwind CSS" />
-
-**Build and cloud**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=cmake,docker,aws,git,github" height="44" alt="CMake, Docker, AWS, Git and GitHub" />
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=cpp,c,python,ts,js,java,rust" height="40" alt="C++, C, Python, TypeScript, JavaScript, Java and Rust" /></td>
+</tr>
+<tr>
+<td><b>Back end and data</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" height="40" alt="FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Redis and Supabase" /></td>
+</tr>
+<tr>
+<td><b>AI and ML</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow" height="40" alt="PyTorch and TensorFlow" /><br />LangChain · RAG · multi-agent systems · NLP · knowledge graphs</td>
+</tr>
+<tr>
+<td><b>Front end</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" height="40" alt="React, Next.js and Tailwind CSS" /></td>
+</tr>
+<tr>
+<td><b>Build and cloud</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&i=cmake,docker,aws,git,github" height="40" alt="CMake, Docker, AWS, Git and GitHub" /></td>
+</tr>
+</table>
 
 ### What I'm good at
 
