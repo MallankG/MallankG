@@ -155,5 +155,7 @@ Every AI coding agent on my computer gets a pet in [AgentWidget](https://github.
 
 - Most of my time went into [skill-difference](https://github.com/MallankG/skill-difference): 20 commits on 1 day. Latest: “Rebuild the page with shadcn/ui, for version 0.2.0”
 - Also pushed to [Trip_Planner](https://github.com/MallankG/Trip_Planner) (6) and [pipeline](https://github.com/MallankG/pipeline) (4).
+- Opened a pull request in [uxlfoundation/oneTBB](https://github.com/uxlfoundation/oneTBB): “Release resources when creating an arena fails”
+- Opened a pull request in [cameron314/concurrentqueue](https://github.com/cameron314/concurrentqueue): “Fix rollback of failed enqueues with a producer token”
 - Busiest day: Saturday, with 75 commits.
 <!--ACTIVITY:END-->
