@@ -17,31 +17,31 @@ Right now that means a small stock exchange in C++ and a quant research platform
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/quantbench"><img src="assets/projects/quantbench.png" width="100%" alt="QuantBench backtester: a market-maker strategy, its profit before and after costs, and a profit chart through the day." /></a>
 <br /><b><a href="https://github.com/MallankG/quantbench">QuantBench</a></b>
-<br />A quant research platform in C++20. It stores every event of a trading day, backtests strategies and prices options. <a href="https://quantbench-one.vercel.app">Try it</a>
+<br />A quant research platform in C++20. It stores every event of a trading day, backtests strategies and prices options.<br /><a href="https://quantbench-one.vercel.app">Live site</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/LatencyEngine"><img src="assets/projects/latencyengine.png" width="100%" alt="LatencyEngine simulator: a live order book, a price chart and the wire between the exchange and the trader." /></a>
 <br /><b><a href="https://github.com/MallankG/LatencyEngine">LatencyEngine</a></b>
-<br />A small stock exchange and a market-making trader, with lock-free queues and Nasdaq ITCH 5.0 data. 42&nbsp;ns per matching command.
+<br />A small stock exchange and a market-making trader, with lock-free queues and Nasdaq ITCH 5.0 data. 42&nbsp;ns per matching command.<br /><a href="https://latencyengine.vercel.app">Live site</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/healthcare-agent-fleet"><img src="assets/projects/relay.png" width="100%" alt="Relay demo page: a patient message three days after knee surgery, and what Relay does with it." /></a>
 <br /><b><a href="https://github.com/MallankG/healthcare-agent-fleet">Relay</a></b>
-<br />AI agents that book visits, check in after surgery and review bills for a hospital. A person makes every clinical or money call. <a href="https://relay-care-demo.vercel.app">Try the demo</a>
+<br />AI agents that book visits, check in after surgery and review bills for a hospital. A person makes every clinical or money call.<br /><a href="https://relay-care-demo.vercel.app">Live site</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/ScrollXiv"><img src="assets/projects/scrollxiv.png" width="100%" alt="ScrollXiv on phone screens: a short video explaining attention, its sources, and a search for papers." /></a>
 <br /><b><a href="https://github.com/MallankG/ScrollXiv">ScrollXiv</a></b>
-<br />Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source. <a href="https://scrollxiv.vercel.app">Try it</a>
+<br />Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source.<br /><a href="https://scrollxiv.vercel.app">Live site</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/Juno"><img src="assets/projects/juno.png" width="100%" alt="Juno sign-in page: Hi, I'm Juno. I read your calendar and mail, tell you what matters, and remember what you tell me." /></a>
 <br /><b><a href="https://github.com/MallankG/Juno">Juno</a></b>
-<br />A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own. <a href="https://juno-mallank.vercel.app">Try it</a>
+<br />A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own.<br /><a href="https://juno-mallank.vercel.app">Live site</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/MallankG/AgentWidget"><img src="assets/projects/agentwidget.png" width="100%" alt="AgentWidget: Claude Code asks to run a command, with Allow once and Deny buttons, above two desktop pets." /></a>
@@ -63,8 +63,8 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 ### Hackathons
 
-- **[Trojan Connect](https://github.com/MallankG/TrojanConnect)**: an agent network for USC campus life. Top 10 in AI out of 90+ teams
-- **[TraceLayer](https://github.com/MallankG/TrojanHacks2026)**: a financial-crime investigation platform, where I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026
+- **[Trojan Connect](https://github.com/MallankG/TrojanConnect)**: an agent network for USC campus life. Top 10 in AI out of 90+ teams · [Live site](https://trojanconnect.vercel.app) · [Demo video](https://youtu.be/jTQyJYumv5U) · [Devpost](https://devpost.com/software/stilldeciding)
+- **[TraceLayer](https://github.com/MallankG/TrojanHacks2026)**: a financial-crime investigation platform, where I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026 · [Live site](https://tracelayer-five.vercel.app) · [Devpost](https://devpost.com/software/tracelayer-matlhk)
 
 ### Open source
 
@@ -93,10 +93,10 @@ Right now that means a small stock exchange in C++ and a quant research platform
 **Earlier projects**
 
 - **Zirccle** *(private)*: an AI wardrobe and social fashion app with a RAG style assistant. 91 API operations, 237 tests
-- **[Puch.AI Inbox Manager](https://github.com/MallankG/puch-inbox-frontend)**: a Gmail subscription manager where LLMs sort senders
-- **[Unified ETL Platform](https://github.com/MallankG/pipeline)**: ingest, clean, version and export AI-ready datasets
+- **[Puch.AI Inbox Manager](https://github.com/MallankG/puch-inbox-frontend)**: a Gmail subscription manager where LLMs sort senders · [Devpost](https://devpost.com/software/puch)
+- **[Unified ETL Platform](https://github.com/MallankG/pipeline)**: ingest, clean, version and export AI-ready datasets · [Live site](https://data-etl-pipeline.vercel.app)
 - **Second Brain** *(private)*: an Obsidian knowledge base any AI agent can read and update
-- More: [Personal Finance Visualizer](https://github.com/MallankG/Personal-finance-visualizer) · [Crop Yield Prediction](https://github.com/MallankG/crop-recommendation-system) · [Music Recommender](https://github.com/MallankG/Music-Recommender) · [Travel Itinerary](https://github.com/MallankG/Travel-itinerary) · [Portfolio site](https://github.com/MallankG/portfolio)
+- More: [Personal Finance Visualizer](https://github.com/MallankG/Personal-finance-visualizer) ([live](https://personal-finance-visualizer-seven-lemon.vercel.app)) · [Crop Yield Prediction](https://github.com/MallankG/crop-recommendation-system) ([live](https://crop-recommendation-system-research.vercel.app/)) · [Music Recommender](https://github.com/MallankG/Music-Recommender) · [Travel Itinerary](https://github.com/MallankG/Travel-itinerary) · [Portfolio site](https://github.com/MallankG/portfolio)
 
 **Also**
 
@@ -149,3 +149,6 @@ Right now that means a small stock exchange in C++ and a quant research platform
 <a href="https://github.com/MallankG/AgentWidget"><img src="assets/pets.png" width="100%" alt="Eight AgentWidget pets: Fig the axolotl for Claude Code, Tuck the snail for Codex, Juno the bunny for Gemini CLI, Dew the frog for Copilot CLI, Button the mushroom for Cursor, Pip the hedgehog for ChatGPT, Dusk the bat for Claude and Perry the pear for Gemini." /></a>
 
 Every AI coding agent on my computer gets a pet in [AgentWidget](https://github.com/MallankG/AgentWidget). A yellow "!" means that agent is waiting on me, a green flag means it's done, and a dizzy pet means something broke.
+
+<!--ACTIVITY:START-->
+<!--ACTIVITY:END-->
