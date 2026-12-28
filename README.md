@@ -14,7 +14,7 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 **[QuantBench](https://github.com/MallankG/quantbench)** · A quant research platform in C++20. It stores every event of a trading day, answers questions about it, backtests strategies and prices options. [Try it](https://quantbench-one.vercel.app)
 
-**[LatencyEngine](https://github.com/MallankG/LatencyEngine)** · A small stock exchange and a market-making trader, with lock-free queues and Nasdaq's ITCH 5.0 market data. 42 ns per matching command.
+**[LatencyEngine](https://github.com/MallankG/LatencyEngine)** · A small stock exchange and a market-making trader, with lock-free queues and Nasdaq's ITCH 5.0 market data. 42&nbsp;ns per matching command.
 
 **[Relay](https://github.com/MallankG/healthcare-agent-fleet)** · AI agents that book visits, check in after surgery, review bills and order supplies for a hospital. Code checks who is asking, and a person makes every clinical or money call. 52/55 on its eval suite. [Try the demo](https://relay-care-demo.vercel.app)
 
