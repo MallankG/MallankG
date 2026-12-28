@@ -15,7 +15,7 @@ from collections import Counter, defaultdict
 USER = "MallankG"
 README = "README.md"
 START, END = "<!--ACTIVITY:START-->", "<!--ACTIVITY:END-->"
-SKIP_REPOS = {f"{USER}/{USER}".lower(), f"{USER}/macos".lower()}
+SKIP_REPOS = {f"{USER}/{r}".lower() for r in (USER, "macos", "Trip_Planner")}
 QUIET = re.compile(r"\b(job|jobs|intern|internship|resume|cv|recruit\w*|application|outreach|interview\w*|offer)\b", re.I)
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
@@ -115,7 +115,7 @@ def build(events, days):
     if top:
         repo, n = top[0]
         d = len(active_days[repo])
-        line = f"Most of my time went into {link(repo)}: {n} commit{'s' * (n != 1)} on {d} day{'s' * (d != 1)}."
+        line = f"Most commits went into {link(repo)}: {n} commit{'s' * (n != 1)} on {d} day{'s' * (d != 1)}."
         if repo in latest_msg:
             line += f" Latest: “{short(latest_msg[repo])}”"
         lines.append(line)
