@@ -30,6 +30,7 @@ def api(path):
 
 
 _public = {}
+_prs = {}
 
 
 def is_public(repo):
@@ -92,7 +93,13 @@ def build(events, days):
             if msgs and repo not in latest_msg:
                 latest_msg[repo] = msgs[-1]
         elif e["type"] == "PullRequestEvent":
-            pr = p.get("pull_request", {})
+            pr = p.get("pull_request") or {}
+            num = p.get("number") or pr.get("number")
+            if ("title" not in pr or "merged" not in pr) and num and len(_prs) < 40:
+                try:
+                    pr = _prs.setdefault((repo, num), api(f"repos/{repo}/pulls/{num}"))
+                except Exception:
+                    continue
             title = pr.get("title", "")
             if not title or QUIET.search(title):
                 continue
