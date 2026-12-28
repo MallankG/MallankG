@@ -151,4 +151,9 @@ Right now that means a small stock exchange in C++ and a quant research platform
 Every AI coding agent on my computer gets a pet in [AgentWidget](https://github.com/MallankG/AgentWidget). A yellow "!" means that agent is waiting on me, a green flag means it's done, and a dizzy pet means something broke.
 
 <!--ACTIVITY:START-->
+**Lately on GitHub, this week** (refreshed every morning)
+
+- Most of my time went into [skill-difference](https://github.com/MallankG/skill-difference): 20 commits on 1 day. Latest: “Rebuild the page with shadcn/ui, for version 0.2.0”
+- Also pushed to [Trip_Planner](https://github.com/MallankG/Trip_Planner) (6) and [pipeline](https://github.com/MallankG/pipeline) (4).
+- Busiest day: Saturday, with 75 commits.
 <!--ACTIVITY:END-->
