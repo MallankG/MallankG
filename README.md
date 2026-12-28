@@ -12,17 +12,44 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 ### Building now
 
-**[QuantBench](https://github.com/MallankG/quantbench)** · A quant research platform in C++20. It stores every event of a trading day, answers questions about it, backtests strategies and prices options. [Try it](https://quantbench-one.vercel.app)
-
-**[LatencyEngine](https://github.com/MallankG/LatencyEngine)** · A small stock exchange and a market-making trader, with lock-free queues and Nasdaq's ITCH 5.0 market data. 42&nbsp;ns per matching command.
-
-**[Relay](https://github.com/MallankG/healthcare-agent-fleet)** · AI agents that book visits, check in after surgery, review bills and order supplies for a hospital. Code checks who is asking, and a person makes every clinical or money call. 52/55 on its eval suite. [Try the demo](https://relay-care-demo.vercel.app)
-
-**[ScrollXiv](https://github.com/MallankG/ScrollXiv)** · Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source. [Try it](https://scrollxiv.vercel.app)
-
-**[Juno](https://github.com/MallankG/Juno)** · A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own. [Try it](https://juno-mallank.vercel.app)
-
-**[AgentWidget](https://github.com/MallankG/AgentWidget)** · A desktop pet for each AI coding agent on your computer. It shows what the agent is doing, and you answer it from the pet.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MallankG/quantbench"><img src="assets/projects/quantbench.png" width="100%" alt="QuantBench backtester: a market-maker strategy, its profit before and after costs, and a profit chart through the day." /></a>
+<br /><b><a href="https://github.com/MallankG/quantbench">QuantBench</a></b>
+<br />A quant research platform in C++20. It stores every event of a trading day, backtests strategies and prices options. <a href="https://quantbench-one.vercel.app">Try it</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MallankG/LatencyEngine"><img src="assets/projects/latencyengine.png" width="100%" alt="LatencyEngine simulator: a live order book, a price chart and the wire between the exchange and the trader." /></a>
+<br /><b><a href="https://github.com/MallankG/LatencyEngine">LatencyEngine</a></b>
+<br />A small stock exchange and a market-making trader, with lock-free queues and Nasdaq ITCH 5.0 data. 42&nbsp;ns per matching command.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MallankG/healthcare-agent-fleet"><img src="assets/projects/relay.png" width="100%" alt="Relay demo page: a patient message three days after knee surgery, and what Relay does with it." /></a>
+<br /><b><a href="https://github.com/MallankG/healthcare-agent-fleet">Relay</a></b>
+<br />AI agents that book visits, check in after surgery and review bills for a hospital. A person makes every clinical or money call. <a href="https://relay-care-demo.vercel.app">Try the demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MallankG/ScrollXiv"><img src="assets/projects/scrollxiv.png" width="100%" alt="ScrollXiv on phone screens: a short video explaining attention, its sources, and a search for papers." /></a>
+<br /><b><a href="https://github.com/MallankG/ScrollXiv">ScrollXiv</a></b>
+<br />Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source. <a href="https://scrollxiv.vercel.app">Try it</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MallankG/Juno"><img src="assets/projects/juno.png" width="100%" alt="Juno sign-in page: Hi, I'm Juno. I read your calendar and mail, tell you what matters, and remember what you tell me." /></a>
+<br /><b><a href="https://github.com/MallankG/Juno">Juno</a></b>
+<br />A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own. <a href="https://juno-mallank.vercel.app">Try it</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/MallankG/AgentWidget"><img src="assets/projects/agentwidget.png" width="100%" alt="AgentWidget: Claude Code asks to run a command, with Allow once and Deny buttons, above two desktop pets." /></a>
+<br /><b><a href="https://github.com/MallankG/AgentWidget">AgentWidget</a></b>
+<br />A desktop pet for each AI coding agent on your computer. It shows what the agent is doing, and you answer it from the pet.
+</td>
+</tr>
+</table>
 
 ### Also built
 
@@ -75,6 +102,43 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 - Runner-up at Techathon (50+ teams) and 6th at TechFiesta (400+ teams). More builds on [Devpost](https://devpost.com/MallankG)
 - Research Lead at DJ InIT.ai, Marketing Head at GDG DJSCE, VP of DJSCE MUN
-- I work in Python, C++, TypeScript, FastAPI, Next.js, PyTorch, Postgres, Redis, Docker and AWS
 
 </details>
+
+### Tech stack
+
+**Languages**<br />
+<img src="https://skillicons.dev/icons?theme=dark&i=cpp,c,python,ts,js,java,rust" height="44" alt="C++, C, Python, TypeScript, JavaScript, Java and Rust" />
+
+**Back end and data**<br />
+<img src="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" height="44" alt="FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Redis and Supabase" />
+
+**AI and ML**<br />
+<img src="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow" height="44" alt="PyTorch and TensorFlow" /><br />
+LangChain · RAG · multi-agent systems · NLP · knowledge graphs
+
+**Front end**<br />
+<img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" height="44" alt="React, Next.js and Tailwind CSS" />
+
+**Build and cloud**<br />
+<img src="https://skillicons.dev/icons?theme=dark&i=cmake,docker,aws,git,github" height="44" alt="CMake, Docker, AWS, Git and GitHub" />
+
+### What I'm good at
+
+- **Low-latency C++**: lock-free queues, order books, Nasdaq ITCH 5.0, and timing every step ([LatencyEngine](https://github.com/MallankG/LatencyEngine), [QuantBench](https://github.com/MallankG/quantbench))
+- **Quant tools**: storing market data, backtesting and pricing options, each part checked against a paper or a known tool
+- **AI agents with guardrails**: plain code decides what an agent may do, a person signs off on the big calls, and evals keep it honest ([Relay](https://github.com/MallankG/healthcare-agent-fleet), [Upscore](https://github.com/MallankG/upscore), [Juno](https://github.com/MallankG/Juno))
+- **Training and testing LLMs**: LoRA, DPO and GRPO from scratch, and benchmarks for how factual a model is across languages
+- **Full-stack apps**: FastAPI back ends, Next.js front ends, shipped live on Vercel
+
+### GitHub activity
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&background=0E1115&border=0E1115&stroke=2A2F36&ring=F0F2F5&fire=F0F2F5&currStreakNum=F0F2F5&sideNums=F0F2F5&currStreakLabel=F0F2F5&sideLabels=969EA8&dates=6B7280&border_radius=16&card_width=820" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&bg_color=0E1115&color=969EA8&line=F0F2F5&point=F0F2F5&area=true&area_color=F0F2F5&hide_border=true&radius=16&title_color=F0F2F5" width="100%" alt="A graph of my GitHub contributions per day over the last month." />
+
+### Just for fun
+
+<a href="https://github.com/MallankG/AgentWidget"><img src="assets/pets.png" width="100%" alt="Eight AgentWidget pets: Fig the axolotl for Claude Code, Tuck the snail for Codex, Juno the bunny for Gemini CLI, Dew the frog for Copilot CLI, Button the mushroom for Cursor, Pip the hedgehog for ChatGPT, Dusk the bat for Claude and Perry the pear for Gemini." /></a>
+
+Every AI coding agent on my computer gets a pet in [AgentWidget](https://github.com/MallankG/AgentWidget). A yellow "!" means that agent is waiting on me, a green flag means it's done, and a dizzy pet means something broke.
