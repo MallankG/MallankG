@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Mallank Gogri. M.S. Computer Science at USC, class of 2028. Beside the name, tilted screens from my projects: QuantBench, LatencyEngine, Relay, AgentWidget, Skill Difference and Juno." />
+<img src="assets/banner-v2.png" width="100%" alt="Mallank Gogri. M.S. Computer Science at USC, class of 2028. Beside the name, tilted screens from my projects: QuantBench, LatencyEngine, Relay, AgentWidget, Skill Difference and Juno." />
 
 ### Hey, I'm Mallank. I build fast systems, and AI that knows when to ask a person.
 
