@@ -9,68 +9,47 @@ Right now I'm building a small stock exchange in C++ and a quant research platfo
 
 ### Building now
 
-<a href="https://github.com/MallankG/quantbench"><img src="assets/work/quantbench.png" align="left" width="42%" alt="QuantBench backtester page: a step-by-step look at your place in the line of orders at one price." /></a>
+<p align="center">
+<a href="https://github.com/MallankG/quantbench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quantbench-dark.png" /><img src="assets/cards/quantbench-light.png" width="410" alt="QuantBench. A quant research desk in C++. It stores a trading day, backtests strategies and prices options. Main tech: C++20, AVX2, PyTorch, MCP." /></picture></a>
+<a href="https://github.com/MallankG/LatencyEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/latencyengine-dark.png" /><img src="assets/cards/latencyengine-light.png" width="410" alt="LatencyEngine. A small stock exchange and a market-making trader. Matching takes 42 ns per command. Main tech: C++20, lock-free queues, ITCH 5.0, WebAssembly." /></picture></a>
+</p>
+<p align="center"><sub>QuantBench: <a href="https://quantbench-one.vercel.app">live site</a> &nbsp;·&nbsp; LatencyEngine: <a href="https://latencyengine.vercel.app">live site</a></sub></p>
 
-**[QuantBench](https://github.com/MallankG/quantbench)**<br />
-A quant research platform in C++20. It stores every event of a trading day, backtests strategies and prices options.<br />
-[Live site](https://quantbench-one.vercel.app) · [Code](https://github.com/MallankG/quantbench)
+<p align="center">
+<a href="https://github.com/MallankG/healthcare-agent-fleet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/relay-dark.png" /><img src="assets/cards/relay-light.png" width="410" alt="Relay. Hospital AI agents for visits, aftercare and bills. A person makes every clinical or money call. Main tech: FastAPI, Google ADK, Gemini, FHIR." /></picture></a>
+<a href="https://github.com/MallankG/ScrollXiv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/scrollxiv-dark.png" /><img src="assets/cards/scrollxiv-light.png" width="410" alt="ScrollXiv. Reels for research: short animated videos of arXiv papers, every sentence linked to its source. Main tech: Manim, Kokoro TTS, Cloudflare Workers, Hono." /></picture></a>
+</p>
+<p align="center"><sub>Relay: <a href="https://relay-care-demo.vercel.app">live site</a> &nbsp;·&nbsp; ScrollXiv: <a href="https://scrollxiv.vercel.app">live site</a></sub></p>
 
-<br clear="left" />
+<p align="center">
+<a href="https://github.com/MallankG/Juno"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/juno-dark.png" /><img src="assets/cards/juno-light.png" width="410" alt="Juno. An assistant for your calendar and mail. It drafts replies and never sends mail on its own. Main tech: AI SDK, Gmail API, Google Calendar, Web Push." /></picture></a>
+<a href="https://github.com/MallankG/AgentWidget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/agentwidget-dark.png" /><img src="assets/cards/agentwidget-light.png" width="410" alt="AgentWidget. A desktop pet for each AI coding agent. It shows what the agent is doing, and you answer it from the pet. Main tech: Rust, Tauri 2, Tokio, agent hooks." /></picture></a>
+</p>
+<p align="center"><sub>Juno: <a href="https://juno-mallank.vercel.app">live site</a>, <a href="https://x.com/MallankG/status/2136858841988165950">demo post</a></sub></p>
 
-<a href="https://github.com/MallankG/LatencyEngine"><img src="assets/work/latencyengine.png" align="left" width="42%" alt="LatencyEngine simulator: a live order book, a price chart and the wire between the exchange and the trader." /></a>
-
-**[LatencyEngine](https://github.com/MallankG/LatencyEngine)**<br />
-A small stock exchange and a market-making trader, with lock-free queues and Nasdaq ITCH 5.0 data. 42&nbsp;ns per matching command.<br />
-[Live site](https://latencyengine.vercel.app) · [Code](https://github.com/MallankG/LatencyEngine)
-
-<br clear="left" />
-
-<a href="https://github.com/MallankG/healthcare-agent-fleet"><img src="assets/work/relay.png" align="left" width="42%" alt="Relay demo page: a patient message three days after knee surgery, and what Relay does with it." /></a>
-
-**[Relay](https://github.com/MallankG/healthcare-agent-fleet)**<br />
-AI agents that book visits, check in after surgery and review bills for a hospital. A person makes every clinical or money call.<br />
-[Live site](https://relay-care-demo.vercel.app) · [Code](https://github.com/MallankG/healthcare-agent-fleet)
-
-<br clear="left" />
-
-<a href="https://github.com/MallankG/ScrollXiv"><img src="assets/work/scrollxiv.png" align="left" width="42%" alt="ScrollXiv on phone screens: a short video explaining attention, its sources, and a search for papers." /></a>
-
-**[ScrollXiv](https://github.com/MallankG/ScrollXiv)**<br />
-Reels for research: short animated videos that explain arXiv papers, with every sentence linked to its source.<br />
-[Live site](https://scrollxiv.vercel.app) · [Code](https://github.com/MallankG/ScrollXiv)
-
-<br clear="left" />
-
-<a href="https://github.com/MallankG/Juno"><img src="assets/work/juno.png" align="left" width="42%" alt="Juno launch screen: Juno remembers. A personal assistant that gets to know you." /></a>
-
-**[Juno](https://github.com/MallankG/Juno)**<br />
-A personal assistant that reads your calendar and mail, drafts replies and remembers what you tell it. It never sends mail on its own.<br />
-[Live site](https://juno-mallank.vercel.app) · [Demo post](https://x.com/MallankG/status/2136858841988165950) · [Code](https://github.com/MallankG/Juno)
-
-<br clear="left" />
-
-<a href="https://github.com/MallankG/AgentWidget"><img src="assets/work/agentwidget.png" align="left" width="42%" alt="AgentWidget: Claude Code asks to run a command, with Allow once and Deny buttons, above two desktop pets." /></a>
-
-**[AgentWidget](https://github.com/MallankG/AgentWidget)**<br />
-A desktop pet for each AI coding agent on your computer. It shows what the agent is doing, and you answer it from the pet.<br />
-[Code](https://github.com/MallankG/AgentWidget)
-
-<br clear="left" />
-
-### Also built
-
-- **[Memory Aware](https://github.com/MallankG/memory-aware)**: a local LLM server that shares one model between apps and says why a request waits
-- **[Skill Difference](https://github.com/MallankG/skill-difference)**: one local page to manage skills across 59 AI coding tools
-- **[Upscore](https://github.com/MallankG/upscore)**: an agent that coaches your credit score up, where every number comes from code, not the model · [Demo video](https://youtu.be/FwU9uwcf6p4)
-- **[Wayfare](https://github.com/MallankG/wayfare)**: a group trip planner you chat with on the web, Telegram, Discord or iMessage
-- **[Learning How to Ask](https://github.com/MallankG/learning-how-to-ask)**: a reimplementation of the BluePen paper, training a chat model to ask better questions
-- **[LLM Techniques](https://github.com/MallankG/LLMtechniques)**: LoRA, DPO, GRPO, KV cache, RoPE and MoE from scratch on a tiny transformer
-- **[Earthquake Sentiment Study](https://github.com/MallankG/earthquake-sentiment-analysis)**: 73,582 records on the Nov 2026 Manhattan Beach earthquake, collected from 9 sources and charted
+<p align="center">
+<a href="https://github.com/MallankG/memory-aware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/memoryaware-dark.png" /><img src="assets/cards/memoryaware-light.png" width="410" alt="Memory Aware. A local LLM server that shares one model between apps and says why a request waits. Main tech: FastAPI, MLX, llama.cpp, OpenAI API." /></picture></a>
+<a href="https://github.com/MallankG/upscore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/upscore-dark.png" /><img src="assets/cards/upscore-light.png" width="410" alt="Upscore. An agent that coaches your credit score up. Every number comes from code, not the model. Main tech: Python standard library, SQLite, AgentMail, Fly.io Sprites." /></picture></a>
+</p>
+<p align="center"><sub>Upscore: <a href="https://youtu.be/FwU9uwcf6p4">demo video</a></sub></p>
 
 ### Hackathons
 
-- **[Trojan Connect](https://github.com/MallankG/TrojanConnect)**: an agent network for USC campus life. Top 10 in AI out of 90+ teams · [Live site](https://trojanconnect.vercel.app) · [Demo video](https://youtu.be/jTQyJYumv5U) · [Devpost](https://devpost.com/software/stilldeciding)
-- **[TraceLayer](https://github.com/MallankG/TrojanHacks2026)**: a financial-crime investigation platform, where I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026 · [Live site](https://tracelayer-five.vercel.app) · [Devpost](https://devpost.com/software/tracelayer-matlhk)
+<p align="center">
+<a href="https://github.com/MallankG/TrojanConnect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/trojanconnect-dark.png" /><img src="assets/tiles/trojanconnect-light.png" width="410" alt="Trojan Connect. An agent network for USC campus life, built at AI@USC. Top 10 in AI out of 90+ teams. Main tech: Gemini, FastAPI, Supabase." /></picture></a>
+<a href="https://github.com/MallankG/TrojanHacks2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/tracelayer-dark.png" /><img src="assets/tiles/tracelayer-light.png" width="410" alt="TraceLayer. A financial-crime investigation platform; I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026. Main tech: LangGraph, PyTorch Geometric." /></picture></a>
+</p>
+<p align="center"><sub>Trojan Connect: <a href="https://trojanconnect.vercel.app">live site</a>, <a href="https://youtu.be/jTQyJYumv5U">demo video</a>, <a href="https://devpost.com/software/stilldeciding">Devpost</a> &nbsp;·&nbsp; TraceLayer: <a href="https://tracelayer-five.vercel.app">live site</a>, <a href="https://devpost.com/software/tracelayer-matlhk">Devpost</a></sub></p>
+
+### Also built
+
+<p align="center">
+<a href="https://github.com/MallankG/skill-difference"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/skilldifference-dark.png" /><img src="assets/tiles/skilldifference-light.png" width="410" alt="Skill Difference. One local page to manage skills across 59 AI coding tools. Main tech: Rust, Axum, TypeScript." /></picture></a>
+<a href="https://github.com/MallankG/wayfare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/wayfare-dark.png" /><img src="assets/tiles/wayfare-light.png" width="410" alt="Wayfare. A group trip planner you chat with on the web, Telegram, Discord or iMessage. Main tech: LangGraph, Groq, FastAPI." /></picture></a>
+<a href="https://github.com/MallankG/learning-how-to-ask"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/learninghowtoask-dark.png" /><img src="assets/tiles/learninghowtoask-light.png" width="410" alt="Learning How to Ask. A reimplementation of the BluePen paper: training a chat model to ask better questions. Main tech: PyTorch, Transformers, PEFT." /></picture></a>
+<a href="https://github.com/MallankG/LLMtechniques"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/llmtechniques-dark.png" /><img src="assets/tiles/llmtechniques-light.png" width="410" alt="LLM Techniques. LoRA, DPO, GRPO, KV cache, RoPE and MoE from scratch on a tiny transformer. Main tech: PyTorch." /></picture></a>
+<a href="https://github.com/MallankG/earthquake-sentiment-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/earthquake-dark.png" /><img src="assets/tiles/earthquake-light.png" width="410" alt="Earthquake Sentiment Study. 73,582 records on the Nov 2026 Manhattan Beach earthquake from 9 sources, charted. Main tech: XLM-RoBERTa, mDeBERTa, GDELT." /></picture></a>
+</p>
 
 ### Open source
 
@@ -113,26 +92,30 @@ A desktop pet for each AI coding agent on your computer. It shows what the agent
 
 ### Tech stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/top/languages-dark.png" />
-  <img src="assets/top/languages-light.png" width="100%" alt="Code by language across 29 public repos: Python 42.3%, TypeScript 30.9%, C++ 10.6%, Rust 8.0%, JavaScript 3.4%, other 4.8%." />
-</picture>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages/languages-mobile-dark.png" /><source media="(max-width: 600px)" srcset="assets/languages/languages-mobile-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/languages/languages-dark.png" /><img src="assets/languages/languages-light.png" width="100%" alt="Code by language across my 29 public repos: Python 42%, TypeScript 31%, C++ 11%, Rust 8%, JavaScript 3%, other 5%." /></picture></p>
 
-**Languages**<br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=cpp,c,python,ts,js,java,rust" /><img src="https://skillicons.dev/icons?theme=light&i=cpp,c,python,ts,js,java,rust" height="40" alt="C++, C, Python, TypeScript, JavaScript, Java and Rust" /></picture>
-
-**Back end and data**<br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" /><img src="https://skillicons.dev/icons?theme=light&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" height="40" alt="FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Redis and Supabase" /></picture>
-
-**AI and ML**<br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow" /><img src="https://skillicons.dev/icons?theme=light&i=pytorch,tensorflow" height="40" alt="PyTorch and TensorFlow" /></picture><br />
-LangChain · RAG · multi-agent systems · NLP · knowledge graphs
-
-**Front end**<br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" /><img src="https://skillicons.dev/icons?theme=light&i=react,nextjs,tailwind" height="40" alt="React, Next.js and Tailwind CSS" /></picture>
-
-**Build and cloud**<br />
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=cmake,docker,aws,git,github" /><img src="https://skillicons.dev/icons?theme=light&i=cmake,docker,aws,git,github" height="40" alt="CMake, Docker, AWS, Git and GitHub" /></picture>
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="40" alt="C++" title="C++" /> <img src="https://skillicons.dev/icons?i=c&theme=dark" height="40" alt="C" title="C" /> <img src="https://skillicons.dev/icons?i=python&theme=dark" height="40" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="40" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="40" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=java&theme=dark" height="40" alt="Java" title="Java" /> <img src="https://skillicons.dev/icons?i=rust&theme=dark" height="40" alt="Rust" title="Rust" /></td>
+</tr>
+<tr>
+<td><b>Back end and data</b></td>
+<td><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="40" alt="FastAPI" title="FastAPI" /> <img src="https://skillicons.dev/icons?i=flask&theme=dark" height="40" alt="Flask" title="Flask" /> <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="40" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="40" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="40" alt="MongoDB" title="MongoDB" /> <img src="https://skillicons.dev/icons?i=redis&theme=dark" height="40" alt="Redis" title="Redis" /> <img src="https://skillicons.dev/icons?i=supabase&theme=dark" height="40" alt="Supabase" title="Supabase" /></td>
+</tr>
+<tr>
+<td><b>AI and ML</b></td>
+<td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="40" alt="PyTorch" title="PyTorch" /> <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="40" alt="TensorFlow" title="TensorFlow" /><br />LangChain · RAG · multi-agent systems · NLP · knowledge graphs</td>
+</tr>
+<tr>
+<td><b>Front end</b></td>
+<td><img src="https://skillicons.dev/icons?i=react&theme=dark" height="40" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="40" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="40" alt="Tailwind CSS" title="Tailwind CSS" /></td>
+</tr>
+<tr>
+<td><b>Build and cloud</b></td>
+<td><img src="https://skillicons.dev/icons?i=cmake&theme=dark" height="40" alt="CMake" title="CMake" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="40" alt="Docker" title="Docker" /> <img src="https://skillicons.dev/icons?i=aws&theme=dark" height="40" alt="AWS" title="AWS" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="40" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" title="GitHub" /></td>
+</tr>
+</table>
 
 ### What I'm good at
 
@@ -149,7 +132,4 @@ LangChain · RAG · multi-agent systems · NLP · knowledge graphs
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&border_radius=16&card_width=820&background=F6F4EF&border=F6F4EF&stroke=D6D2C9&ring=15171A&fire=15171A&currStreakNum=15171A&sideNums=15171A&currStreakLabel=15171A&sideLabels=686C74&dates=8A8F98" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&area=true&hide_border=true&radius=16&bg_color=101318&color=8C949E&line=EEF0F2&point=EEF0F2&area_color=EEF0F2&title_color=EEF0F2" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&area=true&hide_border=true&radius=16&bg_color=F6F4EF&color=686C74&line=15171A&point=15171A&area_color=15171A&title_color=15171A" width="100%" alt="A graph of my GitHub contributions per day over the last month." />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&bg_color=0E1115&color=969EA8&line=F0F2F5&point=F0F2F5&area=true&area_color=F0F2F5&hide_border=true&radius=16&title_color=F0F2F5" width="100%" alt="A graph of my GitHub contributions per day over the last month." />
