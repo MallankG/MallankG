@@ -1,11 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/top/banner-dark.png" />
-  <img src="assets/top/banner-light.png" width="100%" alt="Mallank Gogri. M.S. CS at USC, class of 2028. Fast systems, and AI that knows when to ask a person. Beside the name, a small order book. Along the bottom, a ticker of real numbers: LatencyEngine 42 ns per match, Relay 52 of 55 evals, Trojan Connect top 10 of 90+ teams, TraceLayer top 3 in the financial track, Skill Difference 59 tools, oneTBB PR 2352 and ConcurrentQueue PR 470." />
-</picture>
+<img src="assets/banner-v2.png" width="100%" alt="Mallank Gogri. M.S. Computer Science at USC, class of 2028. Beside the name, tilted screens from my projects: QuantBench, LatencyEngine, Relay, AgentWidget, Skill Difference and Juno." />
 
-Right now I'm building a small stock exchange in C++ and a quant research platform on top of it, where each part is checked against a published paper or a well-known tool. On the AI side, I build agents where plain code, not the model, decides what's allowed, and I do research on making LLMs more factual across languages.
+### Hey, I'm Mallank. I build fast systems, and AI that knows when to ask a person.
 
-[LinkedIn](https://linkedin.com/in/mallankgogri) · [Portfolio](https://mallankg.github.io/portfolio/) · [Email](mailto:mallankgogri1@gmail.com)
+Right now that means a small stock exchange in C++ and a quant research platform on top of it, where each part is checked against a published paper or a well-known tool. On the AI side, I build agents where plain code, not the model, decides what's allowed, and I do research on making LLMs more factual across languages.
+
+<a href="https://linkedin.com/in/mallankgogri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png" /><img src="assets/linkedin-light.png" height="50" alt="LinkedIn" /></picture></a>&nbsp;
+<a href="https://mallankg.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png" /><img src="assets/portfolio-light.png" height="50" alt="Portfolio" /></picture></a>&nbsp;
+<a href="mailto:mallankgogri1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.png" /><img src="assets/email-light.png" height="50" alt="Email me" /></picture></a>
+
+<br />
 
 ### Building now
 
@@ -127,9 +130,6 @@ Right now I'm building a small stock exchange in C++ and a quant research platfo
 
 ### GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&border_radius=16&card_width=820&background=101318&border=101318&stroke=2C323A&ring=EEF0F2&fire=EEF0F2&currStreakNum=EEF0F2&sideNums=EEF0F2&currStreakLabel=EEF0F2&sideLabels=8C949E&dates=6B7280" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&border_radius=16&card_width=820&background=F6F4EF&border=F6F4EF&stroke=D6D2C9&ring=15171A&fire=15171A&currStreakNum=15171A&sideNums=15171A&currStreakLabel=15171A&sideLabels=686C74&dates=8A8F98" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
-</picture>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&background=0E1115&border=0E1115&stroke=2A2F36&ring=F0F2F5&fire=F0F2F5&currStreakNum=F0F2F5&sideNums=F0F2F5&currStreakLabel=F0F2F5&sideLabels=969EA8&dates=6B7280&border_radius=16&card_width=820" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&bg_color=0E1115&color=969EA8&line=F0F2F5&point=F0F2F5&area=true&area_color=F0F2F5&hide_border=true&radius=16&title_color=F0F2F5" width="100%" alt="A graph of my GitHub contributions per day over the last month." />
