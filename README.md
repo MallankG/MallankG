@@ -15,34 +15,44 @@ Right now that means a small stock exchange in C++ and a quant research platform
 <p align="center">
 <a href="https://github.com/MallankG/quantbench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/quantbench-dark.png" /><img src="assets/cards/quantbench-light.png" width="410" alt="QuantBench. A quant research desk in C++. It stores a trading day, backtests strategies and prices options. Main tech: C++20, AVX2, PyTorch, MCP." /></picture></a>
 <a href="https://github.com/MallankG/LatencyEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/latencyengine-dark.png" /><img src="assets/cards/latencyengine-light.png" width="410" alt="LatencyEngine. A small stock exchange and a market-making trader. Matching takes 42 ns per command. Main tech: C++20, lock-free queues, ITCH 5.0, WebAssembly." /></picture></a>
+<br />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://quantbench-one.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/qb-live-dark.png" /><img src="assets/pills/qb-live-light.png" width="162" alt="QuantBench live site" /></picture></a><img src="assets/gap.png" width="237" alt="" />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://latencyengine.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/le-live-dark.png" /><img src="assets/pills/le-live-light.png" width="176" alt="LatencyEngine live site" /></picture></a><img src="assets/gap.png" width="223" alt="" />
 </p>
-<p align="center"><sub>QuantBench: <a href="https://quantbench-one.vercel.app">live site</a> &nbsp;·&nbsp; LatencyEngine: <a href="https://latencyengine.vercel.app">live site</a></sub></p>
 
 <p align="center">
 <a href="https://github.com/MallankG/healthcare-agent-fleet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/relay-dark.png" /><img src="assets/cards/relay-light.png" width="410" alt="Relay. Hospital AI agents for visits, aftercare and bills. A person makes every clinical or money call. Main tech: FastAPI, Google ADK, Gemini, FHIR." /></picture></a>
 <a href="https://github.com/MallankG/ScrollXiv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/scrollxiv-dark.png" /><img src="assets/cards/scrollxiv-light.png" width="410" alt="ScrollXiv. Reels for research: short animated videos of arXiv papers, every sentence linked to its source. Main tech: Manim, Kokoro TTS, Cloudflare Workers, Hono." /></picture></a>
+<br />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://relay-care-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/relay-live-dark.png" /><img src="assets/pills/relay-live-light.png" width="121" alt="Relay live site" /></picture></a><img src="assets/gap.png" width="278" alt="" />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://scrollxiv.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/sx-live-dark.png" /><img src="assets/pills/sx-live-light.png" width="142" alt="ScrollXiv live site" /></picture></a><img src="assets/gap.png" width="257" alt="" />
 </p>
-<p align="center"><sub>Relay: <a href="https://relay-care-demo.vercel.app">live site</a> &nbsp;·&nbsp; ScrollXiv: <a href="https://scrollxiv.vercel.app">live site</a></sub></p>
 
 <p align="center">
 <a href="https://github.com/MallankG/Juno"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/juno-dark.png" /><img src="assets/cards/juno-light.png" width="410" alt="Juno. An assistant for your calendar and mail. It drafts replies and never sends mail on its own. Main tech: AI SDK, Gmail API, Google Calendar, Web Push." /></picture></a>
 <a href="https://github.com/MallankG/AgentWidget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/agentwidget-dark.png" /><img src="assets/cards/agentwidget-light.png" width="410" alt="AgentWidget. A desktop pet for each AI coding agent. It shows what the agent is doing, and you answer it from the pet. Main tech: Rust, Tauri 2, Tokio, agent hooks." /></picture></a>
+<br />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://juno-mallank.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/juno-live-dark.png" /><img src="assets/pills/juno-live-light.png" width="119" alt="Juno live site" /></picture></a><a href="https://x.com/MallankG/status/2136858841988165950"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/juno-post-dark.png" /><img src="assets/pills/juno-post-light.png" width="99" alt="Juno demo post on X" /></picture></a><img src="assets/gap.png" width="181" alt="" />
+<img src="assets/gap.png" width="11" alt="" /><img src="assets/gap.png" width="399" alt="" />
 </p>
-<p align="center"><sub>Juno: <a href="https://juno-mallank.vercel.app">live site</a>, <a href="https://x.com/MallankG/status/2136858841988165950">demo post</a></sub></p>
 
 <p align="center">
 <a href="https://github.com/MallankG/memory-aware"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/memoryaware-dark.png" /><img src="assets/cards/memoryaware-light.png" width="410" alt="Memory Aware. A local LLM server that shares one model between apps and says why a request waits. Main tech: FastAPI, MLX, llama.cpp, OpenAI API." /></picture></a>
 <a href="https://github.com/MallankG/upscore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/upscore-dark.png" /><img src="assets/cards/upscore-light.png" width="410" alt="Upscore. An agent that coaches your credit score up. Every number comes from code, not the model. Main tech: Python standard library, SQLite, AgentMail, Fly.io Sprites." /></picture></a>
+<br />
+<img src="assets/gap.png" width="11" alt="" /><img src="assets/gap.png" width="399" alt="" />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://youtu.be/FwU9uwcf6p4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/up-video-dark.png" /><img src="assets/pills/up-video-light.png" width="160" alt="Upscore demo video" /></picture></a><img src="assets/gap.png" width="239" alt="" />
 </p>
-<p align="center"><sub>Upscore: <a href="https://youtu.be/FwU9uwcf6p4">demo video</a></sub></p>
 
 ### Hackathons
 
 <p align="center">
 <a href="https://github.com/MallankG/TrojanConnect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/trojanconnect-dark.png" /><img src="assets/tiles/trojanconnect-light.png" width="410" alt="Trojan Connect. An agent network for USC campus life, built at AI@USC. Top 10 in AI out of 90+ teams. Main tech: Gemini, FastAPI, Supabase." /></picture></a>
 <a href="https://github.com/MallankG/TrojanHacks2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/tracelayer-dark.png" /><img src="assets/tiles/tracelayer-light.png" width="410" alt="TraceLayer. A financial-crime investigation platform; I built the graph engine. Top 3 in the Financial track at TrojanHacks 2026. Main tech: LangGraph, PyTorch Geometric." /></picture></a>
+<br />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://trojanconnect.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/tc-live-dark.png" /><img src="assets/pills/tc-live-light.png" width="178" alt="Trojan Connect live site" /></picture></a><a href="https://youtu.be/jTQyJYumv5U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/tc-video-dark.png" /><img src="assets/pills/tc-video-light.png" width="105" alt="Trojan Connect demo video" /></picture></a><a href="https://devpost.com/software/stilldeciding"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/tc-devpost-dark.png" /><img src="assets/pills/tc-devpost-light.png" width="84" alt="Trojan Connect on Devpost" /></picture></a><img src="assets/gap.png" width="32" alt="" />
+<img src="assets/gap.png" width="11" alt="" /><a href="https://tracelayer-five.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/tl-live-dark.png" /><img src="assets/pills/tl-live-light.png" width="155" alt="TraceLayer live site" /></picture></a><a href="https://devpost.com/software/tracelayer-matlhk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/tl-devpost-dark.png" /><img src="assets/pills/tl-devpost-light.png" width="84" alt="TraceLayer on Devpost" /></picture></a><img src="assets/gap.png" width="160" alt="" />
 </p>
-<p align="center"><sub>Trojan Connect: <a href="https://trojanconnect.vercel.app">live site</a>, <a href="https://youtu.be/jTQyJYumv5U">demo video</a>, <a href="https://devpost.com/software/stilldeciding">Devpost</a> &nbsp;·&nbsp; TraceLayer: <a href="https://tracelayer-five.vercel.app">live site</a>, <a href="https://devpost.com/software/tracelayer-matlhk">Devpost</a></sub></p>
 
 ### Also built
 
