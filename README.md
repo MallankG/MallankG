@@ -119,20 +119,20 @@ A desktop pet for each AI coding agent on your computer. It shows what the agent
 </picture>
 
 **Languages**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=cpp,c,python,ts,js,java,rust" height="40" alt="C++, C, Python, TypeScript, JavaScript, Java and Rust" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=cpp,c,python,ts,js,java,rust" /><img src="https://skillicons.dev/icons?theme=light&i=cpp,c,python,ts,js,java,rust" height="40" alt="C++, C, Python, TypeScript, JavaScript, Java and Rust" /></picture>
 
 **Back end and data**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" height="40" alt="FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Redis and Supabase" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" /><img src="https://skillicons.dev/icons?theme=light&i=fastapi,flask,nodejs,postgres,mongodb,redis,supabase" height="40" alt="FastAPI, Flask, Node.js, PostgreSQL, MongoDB, Redis and Supabase" /></picture>
 
 **AI and ML**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow" height="40" alt="PyTorch and TensorFlow" /><br />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=pytorch,tensorflow" /><img src="https://skillicons.dev/icons?theme=light&i=pytorch,tensorflow" height="40" alt="PyTorch and TensorFlow" /></picture><br />
 LangChain · RAG · multi-agent systems · NLP · knowledge graphs
 
 **Front end**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" height="40" alt="React, Next.js and Tailwind CSS" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind" /><img src="https://skillicons.dev/icons?theme=light&i=react,nextjs,tailwind" height="40" alt="React, Next.js and Tailwind CSS" /></picture>
 
 **Build and cloud**<br />
-<img src="https://skillicons.dev/icons?theme=dark&i=cmake,docker,aws,git,github" height="40" alt="CMake, Docker, AWS, Git and GitHub" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&i=cmake,docker,aws,git,github" /><img src="https://skillicons.dev/icons?theme=light&i=cmake,docker,aws,git,github" height="40" alt="CMake, Docker, AWS, Git and GitHub" /></picture>
 
 ### What I'm good at
 
