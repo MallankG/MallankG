@@ -107,6 +107,8 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 ### Tech stack
 
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/languages/languages-mobile-dark.png" /><source media="(max-width: 600px)" srcset="assets/languages/languages-mobile-light.png" /><source media="(prefers-color-scheme: dark)" srcset="assets/languages/languages-dark.png" /><img src="assets/languages/languages-light.png" width="100%" alt="Code by language across my 29 public repos: Python 42%, TypeScript 31%, C++ 11%, Rust 8%, JavaScript 3%, other 5%." /></picture></p>
+
 <table>
 <tr>
 <td><b>Languages</b></td>
