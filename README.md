@@ -141,6 +141,6 @@ Right now that means a small stock exchange in C++ and a quant research platform
 
 ### GitHub activity
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&background=0E1115&border=0E1115&stroke=2A2F36&ring=F0F2F5&fire=F0F2F5&currStreakNum=F0F2F5&sideNums=F0F2F5&currStreakLabel=F0F2F5&sideLabels=969EA8&dates=6B7280&border_radius=16&card_width=820&timezone=America/New_York" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mallankg&background=0E1115&border=0E1115&stroke=2A2F36&ring=F0F2F5&fire=F0F2F5&currStreakNum=F0F2F5&sideNums=F0F2F5&currStreakLabel=F0F2F5&sideLabels=969EA8&dates=6B7280&border_radius=16&card_width=820&timezone=America/Los_Angeles" width="100%" alt="My GitHub contribution streak: total contributions, current streak and longest streak." />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mallankg&bg_color=0E1115&color=969EA8&line=F0F2F5&point=F0F2F5&area=true&area_color=F0F2F5&hide_border=true&radius=16&title_color=F0F2F5" width="100%" alt="A graph of my GitHub contributions per day over the last month." />
